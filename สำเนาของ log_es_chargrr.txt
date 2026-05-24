@@ -1,0 +1,63 @@
+✅ START OK
+[13:16:48]📩 [3,"remote-start-CP_1-1769753807393966715",{"status":"Accepted"}]
+[13:16:49]📩 [2,"176975380801","Authorize",{"idTag":"B001"}]
+[13:16:52]📩 [2,"176975381202","StartTransaction",{"connectorId":1,"idTag":"B001","meterStart":643217,"timestamp":"2026-01-30T06:16:52Z"}]
+[13:16:52]⚡ Start Charge
+[13:16:52]📩 [TRAIL] info start_transaction: StartTransaction received
+[13:16:52]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":67,"timestamp":"2026-01-30T06:16:52Z","reason":"start_transaction","status":"Preparing","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:16:46Z","active_transaction_id":4,"meter":{"energy_wh":643164,"power_kw":6.7,"transaction_id":4,"timestamp":"2026-01-30T06:08:53Z"}}
+[13:16:54]📩 [2,"176975381303","StatusNotification",{"connectorId":1,"errorCode":"NoError","info":"Charging","status":"Charging","timestamp":"2026-01-30T06:16:53Z","vendorId":"Delta Electronics","vendorErrorCode":"Charging"}]
+[13:16:54]📩 [TRAIL] info status_notification: status updated
+[13:16:54]📩 {"chargerId":"CP_1","connected":true,"errorCode":"NoError","status":"Charging","timestamp":"2026-01-30T06:16:54Z","type":"charger_status_update"}
+[13:16:54]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":68,"timestamp":"2026-01-30T06:16:54Z","reason":"status_notification","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:16:54Z","active_transaction_id":4,"meter":{"energy_wh":643164,"power_kw":6.7,"transaction_id":4,"timestamp":"2026-01-30T06:08:53Z"}}
+[13:17:16]📩 [2,"176975383604","Heartbeat",{}]
+[13:17:16]💓 Heartbeat (+31s)
+[13:17:47]📩 [2,"176975386605","Heartbeat",{}]
+[13:17:47]💓 Heartbeat (+30s)
+[13:17:53]📩 [2,"176975387206","MeterValues",{"connectorId":1,"transactionId":4,"meterValue":[{"timestamp":"2026-01-30T06:17:52Z","sampledValue":[{"value":"221.44","context":"Sample.Periodic","format":"Raw","measurand":"Voltage","phase":"L1-N","location":"Body","unit":"V"},{"value":"30.42","context":"Sample.Periodic","format":"Raw","measurand":"Current.Import","phase":"L1","location":"Body","unit":"A"},{"value":"6.76","context":"Sample.Periodic","format":"Raw","measurand":"Power.Active.Import","phase":"L1-N","location":"Body","unit":"kW"},{"value":"643305","context":"Sample.Periodic","format":"Raw","measurand":"Energy.Active.Import.Register","phase":"L1-N","location":"Body","unit":"Wh"},{"value":"0","context":"Sample.Periodic","format":"Raw","measurand":"SoC","location":"EV","unit":"Percent"},{"value":"32.00","context":"Sample.Periodic","format":"Raw","measurand":"Current.Offered","phase":"L1","location":"Body","unit":"A"}]}]}]
+[13:17:53]📩 [TRAIL] info meter_values: meter values summary
+[13:17:53]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":69,"timestamp":"2026-01-30T06:17:52Z","reason":"meter_values","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:17:47Z","active_transaction_id":4,"meter":{"energy_wh":643305,"power_kw":6.76,"transaction_id":4,"timestamp":"2026-01-30T06:17:52Z"}}
+[13:18:17]📩 [2,"176975389707","Heartbeat",{}]
+[13:18:17]💓 Heartbeat (+31s)
+[13:18:48]📩 [2,"176975392708","Heartbeat",{}]
+[13:18:48]💓 Heartbeat (+31s)
+[13:18:53]📩 [2,"176975393309","MeterValues",{"connectorId":1,"transactionId":4,"meterValue":[{"timestamp":"2026-01-30T06:18:52Z","sampledValue":[{"value":"221.54","context":"Sample.Periodic","format":"Raw","measurand":"Voltage","phase":"L1-N","location":"Body","unit":"V"},{"value":"30.41","context":"Sample.Periodic","format":"Raw","measurand":"Current.Import","phase":"L1","location":"Body","unit":"A"},{"value":"6.76","context":"Sample.Periodic","format":"Raw","measurand":"Power.Active.Import","phase":"L1-N","location":"Body","unit":"kW"},{"value":"643422","context":"Sample.Periodic","format":"Raw","measurand":"Energy.Active.Import.Register","phase":"L1-N","location":"Body","unit":"Wh"},{"value":"0","context":"Sample.Periodic","format":"Raw","measurand":"SoC","location":"EV","unit":"Percent"},{"value":"32.00","context":"Sample.Periodic","format":"Raw","measurand":"Current.Offered","phase":"L1","location":"Body","unit":"A"}]}]}]
+[13:18:53]📩 [TRAIL] info meter_values: meter values summary
+[13:18:53]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":70,"timestamp":"2026-01-30T06:18:53Z","reason":"meter_values","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:18:47Z","active_transaction_id":4,"meter":{"energy_wh":643422,"power_kw":6.76,"transaction_id":4,"timestamp":"2026-01-30T06:18:52Z"}}
+[13:19:18]📩 [2,"176975395810","Heartbeat",{}]
+[13:19:18]💓 Heartbeat (+30s)
+[13:19:48]📩 [2,"176975398811","Heartbeat",{}]
+[13:19:48]💓 Heartbeat (+30s)
+[13:19:53]📩 [2,"176975399312","MeterValues",{"connectorId":1,"transactionId":4,"meterValue":[{"timestamp":"2026-01-30T06:19:52Z","sampledValue":[{"value":"221.39","context":"Sample.Periodic","format":"Raw","measurand":"Voltage","phase":"L1-N","location":"Body","unit":"V"},{"value":"30.39","context":"Sample.Periodic","format":"Raw","measurand":"Current.Import","phase":"L1","location":"Body","unit":"A"},{"value":"6.75","context":"Sample.Periodic","format":"Raw","measurand":"Power.Active.Import","phase":"L1-N","location":"Body","unit":"kW"},{"value":"643532","context":"Sample.Periodic","format":"Raw","measurand":"Energy.Active.Import.Register","phase":"L1-N","location":"Body","unit":"Wh"},{"value":"0","context":"Sample.Periodic","format":"Raw","measurand":"SoC","location":"EV","unit":"Percent"},{"value":"32.00","context":"Sample.Periodic","format":"Raw","measurand":"Current.Offered","phase":"L1","location":"Body","unit":"A"}]}]}]
+[13:19:53]📩 [TRAIL] info meter_values: meter values summary
+[13:19:53]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":71,"timestamp":"2026-01-30T06:19:53Z","reason":"meter_values","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:19:48Z","active_transaction_id":4,"meter":{"energy_wh":643532,"power_kw":6.75,"transaction_id":4,"timestamp":"2026-01-30T06:19:52Z"}}
+[13:20:19]📩 [2,"176975401913","Heartbeat",{}]
+[13:20:19]💓 Heartbeat (+31s)
+[13:20:49]📩 [2,"176975404914","Heartbeat",{}]
+[13:20:49]💓 Heartbeat (+30s)
+[13:20:53]📩 [2,"176975405215","MeterValues",{"connectorId":1,"transactionId":4,"meterValue":[{"timestamp":"2026-01-30T06:20:52Z","sampledValue":[{"value":"221.15","context":"Sample.Periodic","format":"Raw","measurand":"Voltage","phase":"L1-N","location":"Body","unit":"V"},{"value":"30.38","context":"Sample.Periodic","format":"Raw","measurand":"Current.Import","phase":"L1","location":"Body","unit":"A"},{"value":"6.74","context":"Sample.Periodic","format":"Raw","measurand":"Power.Active.Import","phase":"L1-N","location":"Body","unit":"kW"},{"value":"643645","context":"Sample.Periodic","format":"Raw","measurand":"Energy.Active.Import.Register","phase":"L1-N","location":"Body","unit":"Wh"},{"value":"0","context":"Sample.Periodic","format":"Raw","measurand":"SoC","location":"EV","unit":"Percent"},{"value":"32.00","context":"Sample.Periodic","format":"Raw","measurand":"Current.Offered","phase":"L1","location":"Body","unit":"A"}]}]}]
+[13:20:53]📩 [TRAIL] info meter_values: meter values summary
+[13:20:53]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":72,"timestamp":"2026-01-30T06:20:53Z","reason":"meter_values","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:20:49Z","active_transaction_id":4,"meter":{"energy_wh":643645,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:20:52Z"}}
+[13:21:20]📩 [2,"176975408016","Heartbeat",{}]
+[13:21:20]💓 Heartbeat (+30s)
+[13:21:51]📩 [2,"176975411017","Heartbeat",{}]
+[13:21:51]💓 Heartbeat (+31s)
+[13:21:53]📩 [2,"176975411218","MeterValues",{"connectorId":1,"transactionId":4,"meterValue":[{"timestamp":"2026-01-30T06:21:52Z","sampledValue":[{"value":"221.04","context":"Sample.Periodic","format":"Raw","measurand":"Voltage","phase":"L1-N","location":"Body","unit":"V"},{"value":"30.38","context":"Sample.Periodic","format":"Raw","measurand":"Current.Import","phase":"L1","location":"Body","unit":"A"},{"value":"6.74","context":"Sample.Periodic","format":"Raw","measurand":"Power.Active.Import","phase":"L1-N","location":"Body","unit":"kW"},{"value":"643755","context":"Sample.Periodic","format":"Raw","measurand":"Energy.Active.Import.Register","phase":"L1-N","location":"Body","unit":"Wh"},{"value":"0","context":"Sample.Periodic","format":"Raw","measurand":"SoC","location":"EV","unit":"Percent"},{"value":"32.00","context":"Sample.Periodic","format":"Raw","measurand":"Current.Offered","phase":"L1","location":"Body","unit":"A"}]}]}]
+[13:21:53]📩 [TRAIL] info meter_values: meter values summary
+[13:21:53]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":73,"timestamp":"2026-01-30T06:21:53Z","reason":"meter_values","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:21:51Z","active_transaction_id":4,"meter":{"energy_wh":643755,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:21:52Z"}}
+[13:22:21]📩 [2,"176975414019","Heartbeat",{}]
+[13:22:21]💓 Heartbeat (+30s)
+[13:22:27]📩 [SENT] RemoteStopTransaction to CP_1
+[13:22:27]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":74,"timestamp":"2026-01-30T06:22:26Z","reason":"remote_stop_sent","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:22:21Z","active_transaction_id":4,"meter":{"energy_wh":643755,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:21:52Z"}}
+[13:22:27]✅ STOP OK
+[13:22:29]📩 [3,"remote-stop-CP_1-1769754146556244409",{"status":"Accepted"}]
+[13:22:30]📩 [2,"176975415020","StopTransaction",{"idTag":"B001","meterStop":643828,"timestamp":"2026-01-30T06:22:30Z","transactionId":4,"reason":"Remote"}]
+[13:22:30]🛑 Stop Charge: 611 Wh
+[13:22:30]📩 [TRAIL] info stop_transaction: StopTransaction received
+[13:22:30]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":75,"timestamp":"2026-01-30T06:22:30Z","reason":"stop_transaction","status":"Charging","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:22:21Z","active_transaction_id":0,"meter":{"energy_wh":643755,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:21:52Z"}}
+[13:22:31]📩 [2,"176975415121","StatusNotification",{"connectorId":1,"errorCode":"NoError","info":"Finishing","status":"Finishing","timestamp":"2026-01-30T06:22:31Z","vendorId":"Delta Electronics","vendorErrorCode":"Finishing"}]
+[13:22:31]📩 [TRAIL] info status_notification: status updated
+[13:22:31]📩 {"chargerId":"CP_1","connected":true,"errorCode":"NoError","status":"Finishing","timestamp":"2026-01-30T06:22:31Z","type":"charger_status_update"}
+[13:22:31]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":76,"timestamp":"2026-01-30T06:22:31Z","reason":"status_notification","status":"Finishing","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:22:31Z","active_transaction_id":0,"meter":{"energy_wh":643755,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:21:52Z"}}
+[13:22:31]📩 {"type":"charger_snapshot","chargerId":"CP_1","connectorId":1,"seq":77,"timestamp":"2026-01-30T06:22:31Z","reason":"status_finishing_or_faulted_closed","status":"Finishing","errorCode":"NoError","connected":true,"lastHeartbeat":"2026-01-30T06:22:31Z","active_transaction_id":0,"meter":{"energy_wh":643755,"power_kw":6.74,"transaction_id":4,"timestamp":"2026-01-30T06:21:52Z"}}
+[13:22:51]📩 [2,"176975417122","Heartbeat",{}]
+[13:22:51]💓 Heartbeat (+30s)
